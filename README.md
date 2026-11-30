@@ -77,7 +77,7 @@ homelab:
 - [x] Graduate from university
 - [x] Become a professional developer
 - [x] Build a Proxmox homelab
-- [ ] Build a bare-metal Kubernetes cluster
+- [x] Build a bare-metal Kubernetes cluster
 - [ ] Automate everything
 - [ ] Finish a side project before starting another
 - [ ] Achieve inner peace with YAML
