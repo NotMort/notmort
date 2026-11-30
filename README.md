@@ -71,38 +71,6 @@ homelab:
   unnecessary_complexity: maximum
 ```
 
-## 📜 Developer Lore
-
-```python
-class Mort:
-    def __init__(self):
-        self.role = "Backend Developer"
-        self.location = "Slovenia"
-        self.skills = ["Backend", "Cloud", "DevOps"]
-        self.hobbies = ["Homelab", "Gaming", "Warhammer"]
-        self.coffee = float("inf")
-
-    def solve_problem(self, problem):
-        try:
-            self.google(problem)
-            self.write_code()
-        except Exception:
-            self.restart_server()
-        finally:
-            self.drink_coffee()
-```
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NotMort&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NotMort&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=NotMort&theme=tokyonight&hide_border=true)
-
-</div>
 
 ## 🎯 Current Side Quests
 
