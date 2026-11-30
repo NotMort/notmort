@@ -20,7 +20,7 @@
 - 💻 Backend developer with a weakness for infrastructure.
 - ☁️ Experienced in AWS, serverless and data engineering.
 - 🖥️ Turning old PCs into unnecessarily complicated servers.
-- 🎮 Gaming, Warhammer and questionable side projects.
+- 🎮 Gaming, Gym and questionable side projects.
 - ☕ Powered by Monster and Ai.
 
 ## ⚔️ My Arsenal
