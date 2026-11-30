@@ -1,31 +1,124 @@
-## Hi, I'm Mort 
 
-Backend Enthusiast | Bachelor’s in Computer Science 
+<div align="center">
 
-[![Linkedin Badge](https://img.shields.io/badge/-Mort-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/martin-gruber-280399304/)](https://www.linkedin.com/in/martin-gruber-280399304/)
-[![Instagram Badge](https://img.shields.io/badge/-not.mort-purple?style=flat-square&logo=instagram&logoColor=white&link=https://www.instagram.com/not.mort/)](https://www.instagram.com/not.mort/)
-[![Gmail Badge](https://img.shields.io/badge/-mortgruber@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:mortgruber@gmail.com)](mailto:mortgruber@gmail.com)
+# Hey, I'm Mort 👋
 
-## ⚡ Technologies
+### Backend Developer | Homelab Enjoyer | Professional Bug Manufacturer
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js)
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
-![Heroku](https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=flat-square&logo=gitlab)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Backend+Developer;Homelab+Enjoyer;It+works+on+my+machine;For+the+Omnissiah!)
 
+![Profile Views](https://komarev.com/ghpvc/?username=NotMort&color=blueviolet&style=flat-square)
+
+> If it works, don't touch it.
+> If it doesn't work, put it in a Docker container.
+
+</div>
+
+## 🧙 About Me
+
+- 🎓 Computer Science graduate from FERI, Slovenia.
+- 💻 Backend developer with a weakness for infrastructure.
+- ☁️ Experienced in AWS, serverless and data engineering.
+- 🖥️ Turning old PCs into unnecessarily complicated servers.
+- 🎮 Gaming, Warhammer and questionable side projects.
+- ☕ Powered by Monster and Ai.
+
+## ⚔️ My Arsenal
+
+### Languages
+![Languages](https://skillicons.dev/icons?i=python,js,ts,java,cpp,cs,bash)
+
+### Backend & Databases
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,flask,postgres)
+
+### Cloud & DevOps
+![DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,githubactions,git)
+
+### Other Things I Occasionally Break
+![Other](https://skillicons.dev/icons?i=react,nextjs,godot,grafana,prometheus,nginx)
+
+## 🏰 My Homelab
+
+Because paying for cloud services is too easy.
+
+```yaml
+homelab:
+  owner: Mort
+  status: "It worked yesterday"
+  hypervisor: Proxmox
+
+  services:
+    - Jellyfin
+    - Syncthing
+    - Uptime Kuma
+    - Homepage
+    - Tailscale
+    - Docker
+    - Crafty Controller
+
+  kubernetes_project:
+    status: work_in_progress
+    stack:
+      - K3s
+      - Rancher
+      - Prometheus
+      - Grafana
+      - Argo CD
+      - MinIO
+      - n8n
+
+  electricity_bill: classified
+  unnecessary_complexity: maximum
+```
+
+## 📜 Developer Lore
+
+```python
+class Mort:
+    def __init__(self):
+        self.role = "Backend Developer"
+        self.location = "Slovenia"
+        self.skills = ["Backend", "Cloud", "DevOps"]
+        self.hobbies = ["Homelab", "Gaming", "Warhammer"]
+        self.coffee = float("inf")
+
+    def solve_problem(self, problem):
+        try:
+            self.google(problem)
+            self.write_code()
+        except Exception:
+            self.restart_server()
+        finally:
+            self.drink_coffee()
+```
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NotMort&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NotMort&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=NotMort&theme=tokyonight&hide_border=true)
+
+</div>
+
+## 🎯 Current Side Quests
+
+- [x] Graduate from university
+- [x] Become a professional developer
+- [x] Build a Proxmox homelab
+- [ ] Build a bare-metal Kubernetes cluster
+- [ ] Automate everything
+- [ ] Finish a side project before starting another
+- [ ] Achieve inner peace with YAML
+
+<div align="center">
+
+### ⚙️ Praise the Omnissiah. May the Machine Spirit accept my commits.
+
+**May your builds pass, your containers stay healthy,
+and your production database remain untouched.**
+
+</div>
